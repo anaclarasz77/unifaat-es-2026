@@ -1,8 +1,8 @@
 # TF 15 · Revisão (simulado)
 
-Nome: (seu nome completo)
-RA: (seu RA)
-GitHub: (link do seu perfil, ex.: https://github.com/maria-silva)
+Nome: Ana Clara Santos de Souza
+RA: 6326207
+GitHub: https://github.com/anaclarasz77
 
 > Resolva **sem consultar** (é treino para a prova, que é escrita no papel). Nas objetivas, escreva a **letra** da alternativa que você escolheu. Nas dissertativas, escreva em **texto corrido, com as suas palavras** (nas contas, mostre o raciocínio). Apague as linhas entre parênteses ao responder. Não altere os enunciados.
 
@@ -24,7 +24,7 @@ D) Classe e objeto são sinônimos: a diferença é só o nome usado em cada lin
 
 E) O objeto só existe depois de criar uma `struct` em C, porque o Python não tem classes.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** C
 
 ### Questão 2
 
@@ -40,7 +40,7 @@ D) Ele aponta sempre para o primeiro objeto criado da classe.
 
 E) Ele só é necessário em métodos que não têm retorno.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** B
 
 ### Questão 3
 
@@ -56,7 +56,7 @@ D) Agrupa os dados e os métodos que trabalham com eles e controla o acesso: o d
 
 E) Só faz sentido quando existe uma interface, e sem ela nenhum dado pode ficar privado.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** D
 
 ### Questão 4
 
@@ -72,7 +72,7 @@ D) `Mae` e depois `Filha`, encapsulamento: o método `falar` é privado.
 
 E) `TypeError`, porque o Python não permite métodos com o mesmo nome em classes diferentes.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** A
 
 ### Questão 5
 
@@ -88,7 +88,7 @@ D) O Python não permite que um objeto guarde outro objeto numa propriedade.
 
 E) A relação entre `Turma` e `Professor` é "tem um" (composição ou associação), e a herança é reservada para a relação "é um", como `Arquivo` é um `Item`.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** E
 
 ### Questão 6
 
@@ -104,7 +104,7 @@ D) `[2, 3]`, porque a pilha remove sempre o primeiro elemento que entrou.
 
 E) `[1, 4]`, porque o `desempilhar` retira o elemento do meio.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** B
 
 ### Questão 7
 
@@ -120,7 +120,7 @@ D) O dicionário, porque a busca por chave é O(1): a função de *hash* indica 
 
 E) A pilha, porque o último cadastro inserido é sempre o procurado.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** D
 
 ### Questão 8
 
@@ -136,7 +136,7 @@ D) `a` passa a ficar vazia, porque a lista foi movida para `b`.
 
 E) O programa para com erro, porque duas variáveis não podem apontar para o mesmo objeto.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** C
 
 ### Questão 9
 
@@ -152,7 +152,7 @@ D) A regra das **entidades pequenas**; a correção é aumentar a classe para te
 
 E) A regra da **obsessão por primitivos**; a correção é trocar o nome por um número.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** A
 
 ### Questão 10
 
@@ -176,7 +176,7 @@ D) Tirar o `return` e imprimir o resultado com `print`.
 
 E) Definir o valor padrão antes do `if` (`resultado = "reprovado"`) e deixar o `if` só sobrescrever quando `media >= 6`, ou usar retornos antecipados.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** E
 
 ### Questão 11
 
@@ -192,7 +192,7 @@ D) O `update` remove os pacotes antigos, e o `upgrade` baixa o Ubuntu inteiro de
 
 E) O `update` só funciona no Windows, e o `upgrade` só no Linux.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** B
 
 ### Questão 12
 
@@ -208,7 +208,7 @@ D) Baixa o `git` e toda a sua árvore de dependências, nas versões que combina
 
 E) Só funciona se antes for rodado `chmod 777` no diretório `/usr/bin`.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** D
 
 ### Questão 13
 
@@ -224,7 +224,7 @@ D) `755`: dono, grupo e outros leem e executam.
 
 E) `640`: o dono lê e escreve, e o grupo só lê.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** C
 
 ### Questão 14
 
@@ -240,7 +240,7 @@ D) `645`, ou `rw-r--r-x`: os outros ganharam o `x`.
 
 E) `444`, ou `r--r--r--`: o dono perdeu a escrita.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** A
 
 ### Questão 15
 
@@ -256,7 +256,7 @@ D) `chown projetos maria:maria`
 
 E) `sudo chown -R maria:maria projetos`
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** E
 
 ### Questão 16
 
@@ -272,7 +272,7 @@ D) Usar `git push --force`, que ignora a permissão do repositório.
 
 E) Fazer `git pull` no `main` do professor, que envia as alterações em vez de baixá-las.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** B
 
 ### Questão 17
 
@@ -288,7 +288,7 @@ D) É um recurso do GitHub, e não do Git: um pedido para que o dono do reposit�
 
 E) É criado automaticamente pelo `git push` em qualquer repositório.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** D
 
 ### Questão 18
 
@@ -304,7 +304,7 @@ D) `origin` é a sua máquina e `upstream` é o GitHub; o comando é `git fork u
 
 E) Os dois apontam para o professor; o comando é `git remote remove origin`.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** C
 
 ### Questão 19
 
@@ -320,7 +320,7 @@ D) O heap da memória é a estrutura de dados *heap* (árvore de prioridade), us
 
 E) A stack guarda os frames das chamadas (parâmetros e variáveis locais) e o frame some quando a função retorna; o heap guarda os objetos, acessados por endereço, e uma referência é uma variável na stack que guarda o endereço de um objeto no heap.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** E
 
 ### Questão 20
 
@@ -344,7 +344,7 @@ D) Todas as chamadas terminam ao mesmo tempo, porque o Python executa a recursã
 
 E) Sem o `if n == 0`, a pilha esvaziaria sozinha e o resultado seria 0.
 
-**Sua resposta:** (uma letra, de A a E)
+**Sua resposta:** A
 
 ---
 
@@ -354,31 +354,31 @@ E) Sem o `if n == 0`, a pilha esvaziaria sozinha e o resultado seria 0.
 
 Explique os três pilares da orientação a objetos e dê um exemplo de cada.
 
-**Sua resposta:** (escreva aqui, em texto corrido)
+**Sua resposta:** Os três pilares são encapsulamento, herança e polimorfismo. O encapsulamento protege os dados de uma classe, permitindo o acesso por métodos. A herança permite que uma classe aproveite características de outra, como uma classe Cachorro herdando de Animal. Já o polimorfismo permite que diferentes classes tenham métodos com o mesmo nome, mas comportamentos diferentes.
 
 ### Dissertativa 2
 
 Compare pilha e fila: regra, comandos, um exemplo de cada e o custo das operações.
 
-**Sua resposta:** (escreva aqui, em texto corrido)
+**Sua resposta:** A pilha segue a regra LIFO, ou seja, o último elemento que entra é o primeiro que sai. Seus comandos principais são push, para inserir, e pop, para remover. Um exemplo é uma pilha de pratos. A fila segue a regra FIFO, em que o primeiro elemento que entra é o primeiro que sai. Seus comandos são enqueue, para inserir, e dequeue, para remover. Um exemplo é uma fila de atendimento. Nas implementações adequadas, inserir e remover nas duas estruturas custam O(1).
 
 ### Dissertativa 3
 
 Por que se roda `apt update` antes de `apt upgrade`, e como o `apt` sabe que um pacote mudou sem abrir cada programa?
 
-**Sua resposta:** (escreva aqui, em texto corrido)
+**Sua resposta:** O apt update deve ser executado primeiro porque atualiza a lista de pacotes disponíveis nos repositórios. Depois, o apt upgrade usa essas informações para verificar quais pacotes possuem versões novas e realizar as atualizações. O apt não precisa abrir cada programa, pois consulta os metadados dos repositórios, que informam versões e dependências dos pacotes. Os hashes também podem ser usados para verificar a integridade dos arquivos baixados.
 
 ### Dissertativa 4
 
 Um arquivo `rw-r--r--` precisa virar um script que o **dono** e o **grupo** executam, e do qual os **outros** não podem nem ler. Dê o modo final em número e dois comandos `chmod` possíveis.
 
-**Sua resposta:** (escreva aqui, em texto corrido)
+**Sua resposta:** O modo final pode ser 750, que representa rwxr-x---. Assim, o dono pode ler, escrever e executar; o grupo pode ler e executar; e os outros não têm nenhuma permissão. Os dois comandos possíveis são chmod 750 arquivo.sh e chmod u+x,g+x,o-rwx arquivo.sh.
 
 ### Dissertativa 5
 
 Explique o caminho do fork ao Pull Request e diga por que não se dá `push` direto no repositório do professor.
 
-**Sua resposta:** (escreva aqui, em texto corrido)
+**Sua resposta:** Primeiro, fazemos um fork do repositório do professor para criar uma cópia na nossa conta do GitHub. Depois, clonamos essa cópia para o computador, criamos uma branch, fazemos as alterações e os commits e enviamos com push para o nosso repositório, chamado origin. Por último, abrimos um Pull Request para o repositório original, chamado upstream, para o professor revisar e aceitar as alterações. Não damos push direto porque não temos permissão de escrita no repositório do professor e porque as mudanças precisam passar por revisão.
 
 ### Dissertativa 6
 
@@ -393,10 +393,10 @@ def liberar(existe, pago):
 ```
 
 
-**Sua resposta:** (escreva aqui, em texto corrido)
+**Sua resposta:** O código viola a regra de manter apenas um nível de indentação por método, pois possui um if dentro de outro if. Para corrigir, podemos usar uma condição que verifique se existe e se foi pago ao mesmo tempo, ou usar retornos antecipados para evitar o aninhamento.
 
 ### Dissertativa 7
 
 Explique a diferença entre stack e heap, onde ficam um primitivo e uma referência, e como a call stack se liga à estrutura de dados pilha.
 
-**Sua resposta:** (escreva aqui, em texto corrido)
+**Sua resposta:** A stack é uma região de memória usada principalmente para controlar as chamadas de funções e armazenar informações temporárias, enquanto a heap armazena objetos criados durante a execução do programa. Em um modelo tradicional, um valor primitivo pode ficar diretamente na stack, enquanto uma referência fica na stack apontando para um objeto na heap. Isso depende da linguagem. Em Python, por exemplo, as variáveis são referências a objetos. A call stack funciona como uma pilha, pois a última função chamada é a primeira a terminar.
